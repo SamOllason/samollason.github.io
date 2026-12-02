@@ -57,7 +57,7 @@ It then went on to cite the relevant chunks of code files and constants for more
 
 My thoughts: 'Claim type' and 'claim cause' in this domain are different concepts, but we had obviously got these concepts mixed up when we originally refined the work item, and as a team we had missed them even after 2 rounds of human-led refinement (!). Good catch from AI here!
 
-### (2)
+## (2)
 
 _"What is the authoritative set of Property-eligible causes? The AC says every value must apply to a “Property Claim Type,” but does not define the set or mapping…."_
 
