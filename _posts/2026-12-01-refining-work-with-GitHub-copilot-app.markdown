@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Refining work with AI and the GitHub Copilot"
-date: 2026-01-12
+date: 2026-12-01
 categories: [AI, agentic-assisted development, SDLC]
 ---
 
