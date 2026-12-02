@@ -50,6 +50,7 @@ I found the output of the app to be really consumable. Each of the 5 numbered bu
 Here is what it added to the work item in ADO. I've redacted any sensitive or confidential information. For context, I work in an insurance domain and part of the product that I lead on is essentially a digitised insurance claim journey in a web app.
 
 ## (1)
+
 _"Which field should use the [system2] cause list? … Claim Type Question should use the [system2] Claim Cause List …"._
 
 It then went on to cite the relevant chunks of code files and constants for more context.
@@ -57,12 +58,14 @@ It then went on to cite the relevant chunks of code files and constants for more
 My thoughts: 'Claim type' and 'claim cause' in this domain are different concepts, but we had obviously got these concepts mixed up when we originally refined the work item, and as a team we had missed them even after 2 rounds of human-led refinement (!). Good catch from AI here!
 
 ### (2)
-_What is the authoritative set of Property-eligible causes? The AC says every value must apply to a “Property Claim Type,” but does not define the set or mapping…._
+
+_"What is the authoritative set of Property-eligible causes? The AC says every value must apply to a “Property Claim Type,” but does not define the set or mapping…."_
 
 My thoughts: We hadn't specified this anywhere in the ticket and it wasn't written down anywhere accessible by the tool, and this encouraged us to document this as pre-requisite to working on this task.
 
 ## (3) 
-_What should users see when the [system2] list cannot be loaded or is empty? …Also, the older 404 blocker comment and newer “should not be blocked” comment are unresolved against each other"_ 
+
+_"What should users see when the [system2] list cannot be loaded or is empty? …Also, the older 404 blocker comment and newer “should not be blocked” comment are unresolved against each other"_ 
 
 My thoughts: This is a good spot for an unhappy path which we hadn't thought of, which was useful. 
 
@@ -78,7 +81,7 @@ My thoughts: This is an interesting one and worth pausing on: I have worked on t
 
 ## (5)
 
-_Is this strictly UI work, ... the title says Frontend, but selecting a new code is only useful end-to-end if the form submission maps it correctly…"_
+_"Is this strictly UI work, ... the title says Frontend, but selecting a new code is only useful end-to-end if the form submission maps it correctly…"_
 
 My thoughts: This is a really good comment about the scope of the ticket, and the boundaries of the work. All sensible questions to ask when refining!
 
