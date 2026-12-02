@@ -89,7 +89,7 @@ And it really made me reflect on how to approach and structure requirements in a
 
 In a world where code wasn’t as cheap to generate, my ethos has always been to make work items as small as possible (but no smaller) to get feedback faster etc. So in that sense, I would always opt for separating out front-end and backend work so they can be worked on independently. This also keeps PRs smaller to make code reviews for humans easier. But when AI leads the coding effort, I think this unit of work is too small and focussing on an end-to-end slice is more appropriate.
 
-# Open questions - What I still don't know
+# Open questions - what I still don't know
 
 What is the smallest next step to connect individual work items to wider context about our product? We have some wikis and Sharepoint sites etc. where other information lives, and this is something else to explore (to be clear, we are currently using Azure Dev Ops which isn't as advanced as other project management tools like Linear or Confluence which probably do this out of the box).
 
